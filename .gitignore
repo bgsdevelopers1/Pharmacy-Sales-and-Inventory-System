@@ -1,0 +1,18 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Root-only dependency folders (leading slash preserves assets/vendor/)
+/vendor/
+/node_modules/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.bak
+.idea/
+.vscode/

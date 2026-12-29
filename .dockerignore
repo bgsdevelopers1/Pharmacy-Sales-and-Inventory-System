@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+README.md
+database/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
